@@ -1,0 +1,8 @@
+{
+  "IOUL-YOUSUCK_POWER.description": "Gain [E] every turn due to losing too much.",
+  "IOUL-YOUSUCK_POWER.smartDescription": "Gain [E] at the start of your turn for your skill issue.",
+  "IOUL-YOUSUCK_POWER.title": "lmao what a loser",
+  "IOUL-OVERHEAT.description": "Every card adds Heat equal to its cost ([blue]0[/blue] cost cards add half), at [blue]3[/blue] or more, next card played will exhaust and add a burn to the discard pile.",
+  "IOUL-OVERHEAT.smartDescription": "Every card adds Heat equal to its cost ([blue]0[/blue] cost cards add half), after reaching [blue]3[/blue] [orange]Heat[/orange], next card played will [orange]burn[/orange] and resets.",
+  "IOUL-OVERHEAT.title": "Overheat"
+}

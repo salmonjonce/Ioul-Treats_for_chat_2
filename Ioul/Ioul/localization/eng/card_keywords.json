@@ -1,0 +1,6 @@
+{
+  "IOUL-OVERHEAT.description": "Gain [orange]Heat[/orange] after every card played equal to its cost ([blue]0[/blue] cost cards add half), after reaching [blue]3[/blue], next card exhausts and adds a burn, restarts when this takes effect and at the end of turn",
+  "IOUL-OVERHEAT.title": "Overheat",
+  "IOUL-GAMBLE.description": "Multiply your money from any decimal within [red]0.0[/red] and [blue]2.0[/blue], pure luck this time.",
+  "IOUL-GAMBLE.title": "Gamble"
+}

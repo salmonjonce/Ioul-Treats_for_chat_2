@@ -1,0 +1,4 @@
+{
+  "IOUL-POTATO.description": "Lose {HpLoss:diff()} HP.\n Gain [gold]Rolling boulder {Boulders:diff()}[/gold] times.\n  If this is in your hand at the end of your turn, lose {HpRetain:diff()} hp and this card scales.",
+  "IOUL-POTATO.title": "Potato in your ass"
+}

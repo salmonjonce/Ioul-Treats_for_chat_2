@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://u43rrv8q6h0k"]
+
+[ext_resource type="Texture2D" uid="uid://dkoq16sq1kdsh" path="res://Ioul/images/ancients/ioul.png" id="1_28td5"]
+
+[node name="IoulAncient" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -172.0
+offset_top = -438.99988
+offset_right = 3328.0002
+offset_bottom = 2061.0
+scale = Vector2(0.65, 0.65)
+texture = ExtResource("1_28td5")
