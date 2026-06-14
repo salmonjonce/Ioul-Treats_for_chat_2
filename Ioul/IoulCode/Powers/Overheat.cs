@@ -53,7 +53,7 @@ public class Overheat : IoulPower
             else Heat = Heat + cost;
         }
 
-        if (Heat > 3)
+        if (Heat >= 3)
         {
             toohot = true;
         }
